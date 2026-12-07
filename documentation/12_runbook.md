@@ -1,0 +1,2 @@
+# Ejecución integral
+Desde la raíz: python -m pip install -r requirements-experiments.txt. Ejecuta data_generator/generate.py, generate_sources.py, generate_experiments.py y generate_extended.py con Python. Ejecuta scripts Python y R numerados 00–06 y 08; 07 es lectura. 10 requiere dependencias bayesianas separadas. Dashboards: consulta dashboards/README.md. Registra versiones y salidas; no declares una práctica validada sin ejecutarla. CSV generados localmente. Referencias de frameworks en documentation/07_frameworks.md.
