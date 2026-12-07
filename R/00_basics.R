@@ -1,0 +1,8 @@
+d <- read.csv("datasets/mmm_weekly.csv")
+head(d)
+str(d)
+print(dim(d))
+print(aggregate(revenue ~ region, d, sum))
+d$total_spend <- rowSums(d[c("search_spend","social_spend","tv_spend")])
+d$observed_ratio <- ifelse(d$total_spend > 0,d$revenue/d$total_spend,NA)
+print(head(d[c("week","region","observed_ratio")]))
