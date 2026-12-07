@@ -1,0 +1,2 @@
+# Local Python validation
+Reproduced core calculations on the generated dataset (not a direct execution of every repository script). 832 rows; ETL exact match. Test MAE: known MMM 3227.44 EUR; simple regression 12954.98; multiple regression 3144.88; estimated MMM 3144.40. Validation MAE 3104.37. Experimental iROAS 2.16306, 95% CI [1.70995,2.61617]. Budget optimum approximately [20040.28,15540.84,19418.88] EUR; revenue 93566.70 vs 93355.31. R, MCMC, external frameworks and dashboards remain unverified. Predictive performance is not causal identification.
