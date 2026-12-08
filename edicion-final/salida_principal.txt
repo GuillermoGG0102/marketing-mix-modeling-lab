@@ -1,0 +1,10 @@
+Retenciones: (0.5, 0.5, 0.2)
+MAE validacion: 3132.51
+MAE test: 3370.65
+WAPE test: 1.6447%
+MAE test estacional ingenuo: 10189.00
+Contribuciones / gasto en test: [2.238 2.164 0.197]
+Gasto actual y escenario (miles EUR):
+[[18.942 16.193 23.461]
+ [23.333 18.841 16.423]]
+Ganancia semanal estacionaria modelada: 3805.98

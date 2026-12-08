@@ -1,0 +1,57 @@
+MARKETING MIX MODELING · Laboratorios del libro
+Datos sintéticos. Desde la carpeta extraída:
+  python -m venv .venv
+Activa el entorno y ejecuta:
+  python -m pip install -r requirements.txt
+  python laboratorio.py
+  python graficos.py
+En R base:
+  Rscript laboratorio.R
+Comparar con salida_principal.txt. El libro explica convenciones y límites.
+Laboratorios independientes: MMM_Calibracion.py, MMM_Geografico.py,
+MMM_Caso_Avanzado.py, MMM_Incertidumbre.py y bayes_numpy.py.
+Los ejemplos cuantitativos están en codigo/, uno por tema y lenguaje.
+Adaptadores: usar entornos aislados y contrastar la versión instalada
+con la documentación del capítulo de frameworks. Requieren sus paquetes
+respectivos y reciben datasets/mmm_weekly.csv como argumento.
+Se ejecutaron Python 3.12 y R base mediante WebR. Comparar la salida R
+con salidas_R.txt. Ver el libro para el alcance de los adaptadores.
+
+Frameworks en entornos independientes
+  pip install pymc-marketing==1.5.0
+  python codigo/pymc_demo.py datasets/mmm_weekly.csv
+  pip install google-meridian==2.2.2
+  python codigo/meridian_demo.py datasets/mmm_weekly.csv
+  python codigo/meridian_demo.py datasets/mmm_weekly.csv --posterior
+Para Robyn, instala la versión indicada en codigo/robyn_demo.R y configura
+Nevergrad según su guía oficial antes de usar Rscript. WebR sirve para el
+caso R base y la comprobación de sintaxis del adaptador, sin el backend
+Python de Robyn.
+
+Diagnóstico comparativo de PyMC-Marketing
+  python codigo/pymc_diagnostico.py datasets/mmm_weekly.csv
+  python codigo/pymc_diagnostico.py datasets/mmm_weekly.csv --regularizado
+Las dos salidas archivadas incluyen divergencias por cadena, R-hat, ESS
+y dimensiones de predicción. Entorno contrastado: Python 3.12,
+pymc-marketing 1.5.0, pymc 6.4.0, pymc-extras 0.16.0 y arviz 1.3.0.
+
+Verificación nativa de Robyn
+Entorno contrastado: R 4.5.3, Robyn 3.12.1, reticulate 1.47.0 y
+Nevergrad 1.0.12 en Python 3.11. Apunta RETICULATE_PYTHON al intérprete
+de ese entorno Python antes de abrir R. Después ejecuta:
+  Rscript codigo/robyn_demo.R datasets/mmm_weekly.csv --smoke
+  Rscript codigo/robyn_demo.R datasets/mmm_weekly.csv
+El primer comando prueba 120 iteraciones. El ajuste completo usa cinco
+pruebas de 2.000 iteraciones. ROBYN_CORES permite fijar el paralelismo
+si el sistema R lo admite. El resultado depende del entorno y las semillas.
+El mínimo NRMSE de validación solo describe la búsqueda. Conserva el
+periodo final para validación externa y la evidencia causal para otro control.
+
+Ruta del capítulo 3 · programacion/
+Extrae el ZIP y abre programacion como carpeta de trabajo.
+Python 3.12: instala programacion/requirements.txt desde esa carpeta
+y ejecuta python python/01_funciones.py (usar el intérprete de .venv).
+R base: Rscript r/01_funciones.R o source("r/01_funciones.R") en RStudio.
+Las carpetas python/ y r/ contienen seis fichas por lenguaje. El capítulo
+explica la instalación y muestra los listados y las soluciones. La prueba
+comprobaciones.txt registra las dos ejecuciones y la comparación de salidas.

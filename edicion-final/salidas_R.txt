@@ -1,0 +1,32 @@
+laboratorio.R
+ a1  a2  a3 
+0.5 0.5 0.2 
+    validation_mae           test_mae          test_wape seasonal_naive_mae 
+      3.132514e+03       3.370647e+03       1.644710e-02       1.018900e+04 
+                              
+2.2382363 2.1642089 0.1967337 
+         search_spend social_spend tv_spend
+current      18.94241     16.19306 23.46132
+scenario     23.33332     18.84054 16.42293
+steady_state_gain 
+         3805.982 
+codigo/cap01.R
+[1] 3 1
+[1] 8.3786816 0.8931375
+codigo/cap02.R
+[1] 0.6227106 0.7500000 0.6187500
+codigo/cap03.R
+0.4506939 with absolute error < 3.8e-14
+[1] 0.4506939
+codigo/cap04.R
+[1]  99.36101438 140.63898562   0.05693985
+codigo/cap05.R
+[1] 3.135980 1.974106
+codigo/cap06.R
+[1]  7.2000 11.6619
+codigo/cap07.R
+[1] 2.8000000 0.2000000 1.9234614 3.6765386 0.6708204
+codigo/cap08.R
+[1] 0.006178029 0.997963050
+codigo/cap09.R
+[1] 16.75445 13.24555 91.16963

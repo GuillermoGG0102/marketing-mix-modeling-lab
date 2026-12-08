@@ -1,0 +1,26 @@
+>> Running feature engineering...
+Input data has 156 weeks in total: 2023-01-02 to 2025-12-28
+Initial model is built on rolling window of 156 week: 2023-01-02 to 2025-12-28
+Time-series validation with train_size range of 70%-80% of the data...
+Using geometric adstocking with 11 hyperparameters (11 to iterate + 0 fixed) on 6 cores
+>>> Starting 5 trials with 2000 iterations each using TwoPointsDE nevergrad algorithm...
+Running trial 1 of 5
+Finished in 1.23 mins
+Running trial 2 of 5
+Finished in 1.32 mins
+Running trial 3 of 5
+Finished in 1.38 mins
+Running trial 4 of 5
+Finished in 1.32 mins
+Running trial 5 of 5
+Finished in 1.33 mins
+- DECOMP.RSSD NOT converged: sd@qt.20 0.073 <= 0.098 & |med@qt.20| 0.1 > 0.018
+- NRMSE NOT converged: sd@qt.20 0.059 > 0.055 & |med@qt.20| 0.068 <= 0.21
+Total run time: 6.69 mins
+trial1 | candidatos: 2004 | NRMSE de validación mínimo: 0.05021773
+trial2 | candidatos: 2004 | NRMSE de validación mínimo: 0.06532784
+trial3 | candidatos: 2004 | NRMSE de validación mínimo: 0.05327064
+trial4 | candidatos: 2004 | NRMSE de validación mínimo: 0.05497776
+trial5 | candidatos: 2004 | NRMSE de validación mínimo: 0.05205712
+R: 4.5.3 | Nevergrad: 1.0.12
+Ajuste terminado. Robyn: 3.12.1

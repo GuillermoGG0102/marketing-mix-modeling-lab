@@ -1,0 +1,13 @@
+sales <- read.csv("datos/ventas.csv")
+sales$week <- as.Date(sales$week)
+cutoff <- as.Date("2025-01-20")
+train <- subset(sales, week < cutoff)
+test <- subset(sales, week >= cutoff)
+baseline <- aggregate(revenue ~ region, data = train, FUN = mean)
+names(baseline)[2] <- "baseline"
+scored <- merge(test, baseline, by = "region", all.x = TRUE)
+scored$error_abs <- abs(scored$revenue - scored$baseline)
+stopifnot(max(train$week) < min(test$week), !anyNA(scored$baseline))
+print(scored[c("region", "baseline", "error_abs")])
+print(c(MAE = mean(scored$error_abs)))
+stopifnot(mean(scored$error_abs) == 110)

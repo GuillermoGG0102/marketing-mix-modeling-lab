@@ -1,0 +1,31 @@
+Initializing NUTS using jitter+adapt_diag...
+Sequential sampling (4 chains in 1 job)
+NUTS: [adstock_alpha, saturation_lam, saturation_beta, gamma_control, intercept_contribution, y_sigma]
+Sampling 4 chains for 1_800 tune and 1_000 draw iterations (7_200 + 4_000 draws total) took 139 seconds.
+There was 1 divergence after tuning. Increase `target_accept` or reparameterize.
+Computing ... ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 100% 0:00:00
+Divergencias por cadena: [0, 0, 0, 1]
+adstock_alpha coordenadas en colas (5%–95%): [0, 1, 0]
+saturation_lam coordenadas en colas (5%–95%): [0, 1, 1]
+saturation_beta coordenadas en colas (5%–95%): [0, 1, 1]
+gamma_control coordenadas en colas (5%–95%): [0, 0, 0, 0]
+intercept_contribution coordenadas en colas (5%–95%): 0
+y_sigma coordenadas en colas (5%–95%): 0
+                              r_hat ess_bulk ess_tail
+adstock_alpha[search_spend]    1.00     2500     2032
+adstock_alpha[social_spend]    1.00     2413     1821
+adstock_alpha[tv_spend]        1.00     2007     1445
+saturation_lam[search_spend]   1.00     2464     2162
+saturation_lam[social_spend]   1.01     1038      853
+saturation_lam[tv_spend]       1.00     2496     1928
+saturation_beta[search_spend]  1.00     2145     2325
+saturation_beta[social_spend]  1.00     1638     1280
+saturation_beta[tv_spend]      1.00     1610     1850
+gamma_control[price]           1.00     2771     2700
+gamma_control[promo]           1.00     2567     2285
+gamma_control[season]          1.00     2607     2948
+gamma_control[trend]           1.00     3185     2803
+intercept_contribution         1.00     1333     1761
+y_sigma                        1.00     3816     2838
+Sampling: [y]
+Dimensiones predictivas: {'chain': 4, 'draw': 1000, 'date': 52}

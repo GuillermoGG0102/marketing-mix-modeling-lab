@@ -1,0 +1,5 @@
+media <- read.csv("datos/medios.csv")
+media$week <- as.Date(media$week)
+madrid <- subset(media, region == "Madrid")
+print(c(filas = nrow(madrid), gasto = sum(madrid$spend)))
+stopifnot(nrow(madrid) == 6, sum(madrid$spend) == 670)

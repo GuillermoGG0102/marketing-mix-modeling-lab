@@ -1,0 +1,5 @@
+media <- read.csv("datos/medios.csv")
+weekly <- aggregate(spend ~ week + region, data = media, FUN = sum)
+print(weekly)
+stopifnot(nrow(weekly) == 5, sum(weekly$spend) == 900)
+stopifnot(sum(weekly$spend) == sum(media$spend))

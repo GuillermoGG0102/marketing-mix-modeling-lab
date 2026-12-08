@@ -1,0 +1,16 @@
+Origen 78: MAE 2169.56
+Origen 104: MAE 3009.74
+Origen 130: MAE 3409.50
+                   OLS       HAC
+intercepto    16010.02  11965.71
+price           139.15    113.17
+promo          2342.21   1970.99
+season          652.40    546.26
+trend             6.87      6.36
+search_spend   3682.33   3300.29
+social_spend   7405.10   7900.24
+tv_spend      10715.78  11784.92
+    lb_stat  lb_pvalue
+4  2.793374   0.592977
+8  8.967623   0.345035
+MAE test: 3227.44

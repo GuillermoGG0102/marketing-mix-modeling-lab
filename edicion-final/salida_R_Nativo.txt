@@ -1,0 +1,11 @@
+ a1  a2  a3 
+0.5 0.5 0.2 
+    validation_mae           test_mae          test_wape seasonal_naive_mae 
+      3.132514e+03       3.370647e+03       1.644710e-02       1.018900e+04 
+                              
+2.2382363 2.1642089 0.1967337 
+         search_spend social_spend tv_spend
+current      18.94241     16.19306 23.46132
+scenario     23.33332     18.84054 16.42293
+steady_state_gain 
+         3805.982 

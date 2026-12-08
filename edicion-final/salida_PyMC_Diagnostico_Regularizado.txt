@@ -1,0 +1,24 @@
+Initializing NUTS using jitter+adapt_diag...
+Sequential sampling (4 chains in 1 job)
+NUTS: [adstock_alpha, saturation_lam, saturation_beta, gamma_control, intercept_contribution, y_sigma]
+Sampling 4 chains for 1_800 tune and 1_000 draw iterations (7_200 + 4_000 draws total) took 153 seconds.
+Computing ... ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 100% 0:00:00
+Divergencias por cadena: [0, 0, 0, 0]
+                              r_hat ess_bulk ess_tail
+adstock_alpha[search_spend]    1.00     2311     1732
+adstock_alpha[social_spend]    1.00     1978     1293
+adstock_alpha[tv_spend]        1.00     1616     1389
+saturation_lam[search_spend]   1.00     2813     2732
+saturation_lam[social_spend]   1.00     1476     1735
+saturation_lam[tv_spend]       1.00     3345     2509
+saturation_beta[search_spend]  1.00     1847     1892
+saturation_beta[social_spend]  1.00     1456     1359
+saturation_beta[tv_spend]      1.00     1330     1270
+gamma_control[price]           1.00     2431     2664
+gamma_control[promo]           1.00     2299     2513
+gamma_control[season]          1.00     2575     2433
+gamma_control[trend]           1.00     3522     2776
+intercept_contribution         1.00     1405     1491
+y_sigma                        1.00     4138     2639
+Sampling: [y]
+Dimensiones predictivas: {'chain': 4, 'draw': 1000, 'date': 52}

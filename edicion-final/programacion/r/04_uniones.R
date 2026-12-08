@@ -1,0 +1,11 @@
+keys <- c("week", "region")
+media <- read.csv("datos/medios.csv")
+sales <- read.csv("datos/ventas.csv")
+spend <- aggregate(spend ~ week + region, data = media, FUN = sum)
+stopifnot(!anyNA(media[keys]), !anyNA(sales[keys]))
+stopifnot(!anyDuplicated(sales[keys]), !anyDuplicated(spend[keys]))
+panel <- merge(sales, spend, by = keys, all.x = TRUE)
+missing <- panel[is.na(panel$spend), keys]
+print(missing)
+stopifnot(nrow(panel) == 6, nrow(missing) == 1)
+stopifnot(sum(panel$revenue) == sum(sales$revenue), sum(panel$revenue) == 4480)

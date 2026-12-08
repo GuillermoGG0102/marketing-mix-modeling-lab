@@ -1,0 +1,3 @@
+Meridian 2.2.2 | Modelo de Madrid de una sola geografía
+Muestras previas: {'chain': 1, 'draw': 200, 'media_channel': 3, 'geo': 1, 'control_variable': 3, 'knots': 1, 'time': 156}
+Frozen({'chain': 4, 'draw': 1000, 'media_channel': 3, 'geo': 1, 'control_variable': 3, 'knots': 1, 'time': 156})

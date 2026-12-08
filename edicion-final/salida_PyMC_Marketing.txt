@@ -1,0 +1,10 @@
+Initializing NUTS using jitter+adapt_diag...
+Sequential sampling (4 chains in 1 job)
+NUTS: [adstock_alpha, saturation_lam, saturation_beta, gamma_control, intercept_contribution, y_sigma]
+Sampling 4 chains for 1_800 tune and 1_000 draw iterations (7_200 + 4_000 draws total) took 131 seconds.
+There were 3 divergences after tuning. Increase `target_accept` or reparameterize.
+Computing ... ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 100% 0:00:00
+Sampling: [y]
+Prediccion {'chain': 4, 'draw': 1000, 'date': 52}
+Divergencias 3
+Predicciones posteriores finitas en el bloque temporal.
